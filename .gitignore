@@ -32,8 +32,8 @@ wheels/
 
 # 模型和数据输出
 output/
-data/*.json
-!data/.gitkeep
+*.ckpt
+*.bin
 
 # 日志
 *.log
